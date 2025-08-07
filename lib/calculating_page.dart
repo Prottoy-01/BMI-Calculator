@@ -44,14 +44,14 @@ class _CalculateState extends State<Calculate> {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Text('Your BMI is:', style: TextStyle(fontSize: 24)),
-              SizedBox(height: 20),
+              SizedBox(height: 6),
               Text(
                 widget.result().toStringAsFixed(2),
                 style: TextStyle(fontSize: 32, fontWeight: FontWeight.bold),
               ),
               SizedBox(height: 20),
               Text('Your BMI Status is:', style: TextStyle(fontSize: 24)),
-              SizedBox(height: 20),
+              SizedBox(height: 6),
               Text(
                 widget.bmistatus().toString(),
                 style: TextStyle(fontSize: 24, fontWeight: FontWeight.bold),
